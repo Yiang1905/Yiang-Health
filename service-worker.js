@@ -26,7 +26,7 @@ const ASSETS = [
   './image/cities/jincheng-huangcheng-xiangfu-1.jpg','./image/cities/jincheng-huangcheng-xiangfu-2.jpg',
   './image/cities/jincheng-dayang-illustrative.jpg','./image/cities/jincheng-manghe-illustrative.jpg','./image/cities/jincheng-diji-illustrative.jpg',
   './image/cities/linfen-hukou-waterfall.jpg','./image/cities/linfen-guangsheng-temple.jpg','./image/cities/linfen-xiaoxitian.jpg','./image/cities/linfen-taosi-pottery.jpg',
-  './image/cities/linfen-spring.jpg','./image/cities/linfen-summer.jpg','./image/cities/linfen-autumn.jpg','./image/cities/linfen-winter.jpg',
+  './image/cities/linfen-spring.jpg','./image/cities/linfen-summer.jpg','./image/cities/linfen-autumn.jpg','./image/cities/linfen-hukou-november.jpg',
   './modules/config.js','./modules/data.js','./modules/safety.js','./modules/i18n.js','./modules/china-map.js','./modules/home-map-i18n.js',
   './modules/wellness.js','./modules/access.js','./modules/destinations.js','./modules/planner.js',
   './data/pilots.json','./data/guide-details.json','./data/cities.json','./data/services.json'
